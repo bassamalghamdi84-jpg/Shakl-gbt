@@ -1,390 +1,597 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#08090d"><title>ALMOGHANI.NET | بوابتك الرقمية</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>ALMOGHANI LIVE</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Tajawal:wght@400;700;900&family=Amiri:wght@400;700&family=Lalezar&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07080c;--panel:#111217;--panel2:#191a20;--red:#f20b20;--red2:#85000c;--silver:#e8edf3;--muted:#a8aab2;--line:#7f1821;--glow:0 0 18px #f20b2055, inset 0 0 16px #f20b2015}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#421018 0,transparent 38%),linear-gradient(135deg,#050609,#111116 50%,#050609);color:var(--silver);font-family:Cairo,Arial,sans-serif;min-height:100vh}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}.top{height:64px;border-bottom:1px solid #6f1720;background:#08090deF;display:flex;align-items:center;gap:18px;padding:8px 3%;position:sticky;top:0;z-index:20;box-shadow:0 5px 25px #0009}.brand-mini{font:800 19px Orbitron;color:#fff;white-space:nowrap;text-shadow:0 0 10px #f00}.brand-mini b{color:#f21b2b}.search{flex:1;max-width:560px;margin:auto;display:flex;border:1px solid #555;border-radius:30px;background:#111;padding:7px 15px}.search input{width:100%;background:none;border:0;outline:0;color:white;font:inherit}.top-actions{display:flex;gap:8px}.small-btn{border:1px solid #6f7279;border-radius:20px;background:#14151a;padding:7px 13px}.small-btn:hover{border-color:var(--red);box-shadow:var(--glow)}.nav{display:flex;overflow-x:auto;gap:5px;padding:8px 2.5%;background:#0c0d11;border-bottom:2px solid #8f111d;scrollbar-width:none}.nav a{flex:1;min-width:105px;text-align:center;padding:9px 8px;border:1px solid #292a30;border-radius:9px;background:linear-gradient(#1b1c21,#090a0e);font-size:13px;font-weight:800;white-space:nowrap}.nav a span{display:block;font-size:20px;line-height:1.3}.nav a.active,.nav a:hover{border-color:#ff2638;background:linear-gradient(#9e0613,#26070b);box-shadow:var(--glow)}.wrap{max-width:1500px;margin:auto;padding:16px 2.5%}.hero{min-height:350px;display:grid;grid-template-columns:1fr 270px;gap:14px}.hero-main{position:relative;overflow:hidden;border:1px solid #9c202a;border-radius:16px;background:linear-gradient(90deg,#090a0d 0%,#1d090d 45%,#08090d 100%);box-shadow:var(--glow);display:flex;align-items:center;justify-content:center;text-align:center;padding:35px 20px}.hero-main:before,.hero-main:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #e51b2e66;border-radius:50%;box-shadow:0 0 35px #ef102455,inset 0 0 35px #ef102422}.hero-main:after{width:300px;height:300px}.hero-copy{position:relative;z-index:2;width:100%}.crown{font-size:76px;filter:drop-shadow(0 0 15px #f20b20);line-height:1}.hero h1{font:900 clamp(32px,5vw,66px) Orbitron,Cairo,sans-serif;direction:ltr;margin:10px 0;text-shadow:3px 4px #5b0710,0 0 20px #f00}.hero h1 em{font-style:normal;color:#f21a2b}.tagline{font-size:19px;font-weight:800}.checks{display:flex;justify-content:center;flex-wrap:wrap;gap:17px;margin:16px 0;color:#ddd;font-size:13px}.checks b{color:#2de18c}.primary{border:1px solid #ff4a56;border-radius:30px;padding:10px 28px;background:linear-gradient(#ff2637,#8a0010);font-weight:900;box-shadow:0 0 20px #f20b2077}.primary:hover{filter:brightness(1.2);transform:translateY(-1px)}.matches{border:1px solid #a3212c;border-radius:15px;background:linear-gradient(145deg,#18191e,#08090c);box-shadow:var(--glow);padding:14px}.matches h3{margin:0 0 8px;font-size:17px}.live{float:left;background:#ed1025;border-radius:20px;padding:1px 10px;font-size:11px}.match{display:grid;grid-template-columns:1fr 45px 1fr;align-items:center;text-align:center;padding:12px 3px;border-top:1px solid #333;font-size:12px}.match strong{color:#ff2638;font:800 14px Orbitron}.match small{display:block;color:#aaa}.quick{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:14px 0}.quick a{min-height:92px;border:1px solid #a51a27;border-radius:13px;background:linear-gradient(145deg,#202127,#08090c 65%);box-shadow:inset 0 0 12px #f20b2017,0 4px 10px #0008;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;font-weight:800;font-size:13px;transition:.2s}.quick a:hover{transform:translateY(-4px);border-color:#ff3345;box-shadow:var(--glow)}.quick i{font-style:normal;font-size:27px}.content{display:grid;grid-template-columns:1fr 2.6fr 1fr;gap:12px}.panel{border:1px solid #5e2028;border-radius:13px;background:linear-gradient(145deg,#191a20,#090a0e);padding:13px;box-shadow:0 5px 18px #0008}.panel h3{margin:0 0 10px;font-size:16px;border-bottom:1px solid #4d1a20;padding-bottom:8px}.tool-row{display:flex;justify-content:space-between;align-items:center;padding:8px 4px;border-bottom:1px solid #292a30;font-size:13px}.tool-row:last-child{border:0}.tool-row span{color:#f45}.editor{min-height:190px;display:flex;align-items:center;justify-content:space-around;gap:12px;background:radial-gradient(ellipse at 70% 40%,#56101a,#121319 60%);border:1px solid #85202a;border-radius:12px;padding:20px}.code-icon{font:800 55px Orbitron;color:#ff2738;text-shadow:0 0 20px #f00}.editor h2{font-size:30px;margin:0}.editor p{margin:3px 0 12px;color:#c7c7cc}.standings div{display:flex;justify-content:space-between;border-bottom:1px solid #292a30;padding:6px;font-size:12px}.standings b{color:#ff3546}.section-title{margin:26px 0 12px;font-size:21px}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{padding:18px;border:1px solid #4b2026;border-radius:12px;background:linear-gradient(140deg,#1c1d23,#090a0d);min-height:115px}.feature strong{display:block;font-size:17px}.feature p{color:#aaa;font-size:12px;margin:5px 0}.footer{margin-top:22px;padding:18px;border-top:2px solid #71131d;text-align:center;color:#aaa;font-size:12px;background:#08090c}.footer b{color:#fff;font:700 16px Orbitron}.footer b span{color:#f21b2b}
-.broadcast-screen{position:relative;width:100%;max-width:1180px;margin:16px auto 0;border:2px solid #a81727;border-radius:18px 18px 18px 18px;overflow:hidden;background:#030406;box-shadow:0 0 24px #f20b2044,inset 0 0 18px #f20b2018;transition:width .2s ease,max-width .2s ease,border-radius .2s ease}
-.broadcast-top{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:linear-gradient(90deg,#25070c,#111217);border-bottom:1px solid #741722;font-size:12px;font-weight:800}
-.broadcast-live{display:inline-flex;align-items:center;gap:6px;color:#fff;background:#bd071a;border-radius:20px;padding:3px 10px}
-.broadcast-live:before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 9px #fff}
-.broadcast-video-wrap{position:relative;background:radial-gradient(ellipse at center,#1d1014,#020203 70%);aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
-.broadcast-video{display:block;width:100%;height:100%;object-fit:contain;background:#030303;position:absolute;inset:0}
-.broadcast-logo{position:absolute;z-index:4;width:120px;height:auto;max-height:35%;object-fit:contain;display:none;pointer-events:none;filter:drop-shadow(0 2px 8px #000c)}
-.broadcast-logo.pos-tl{top:14px;left:14px}.broadcast-logo.pos-tr{top:14px;right:14px}.broadcast-logo.pos-bl{bottom:14px;left:14px}.broadcast-logo.pos-br{bottom:14px;right:14px}.broadcast-logo.pos-tc{top:14px;left:50%;transform:translateX(-50%)}.broadcast-logo.pos-bc{bottom:14px;left:50%;transform:translateX(-50%)}
-.broadcast-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#ddd;pointer-events:none;text-align:center}
-.broadcast-placeholder .play-mark{font-size:42px;color:#ff2638;text-shadow:0 0 20px #f20b20}
-.broadcast-placeholder strong{font-size:clamp(15px,2vw,22px)}
-.broadcast-placeholder small{color:#999;font-size:12px}
-.broadcast-controls{display:flex;gap:8px;padding:10px;background:#0d0e12;border-top:1px solid #49131b}
-.broadcast-controls input{flex:1;min-width:0;background:#050609;color:#fff;border:1px solid #5d2029;border-radius:9px;padding:9px 11px;font:inherit;font-size:12px;outline:none;direction:ltr;text-align:left}
-.broadcast-controls button{border:1px solid #ff4050;border-radius:9px;padding:8px 15px;background:linear-gradient(#d7192b,#79000c);font-weight:800;white-space:nowrap}
-.broadcast-status{padding:0 12px 9px;background:#0d0e12;color:#aaa;font-size:11px;text-align:right}
-@media(max-width:580px){.broadcast-screen{margin-top:12px;width:100%!important;max-width:100%!important}.broadcast-controls{gap:6px;padding:8px}.broadcast-controls input{font-size:11px;padding:8px}.broadcast-controls button{font-size:12px;padding:7px 10px}.broadcast-top{font-size:11px}}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.matches{display:none}.quick{grid-template-columns:repeat(4,1fr)}.content{grid-template-columns:1fr 2fr}.content .standings{grid-column:1/-1}.feature-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:580px){.top{gap:7px;padding:7px 10px}.brand-mini{font-size:13px}.search{max-width:none}.top-actions .small-btn:first-child{display:none}.nav a{min-width:90px;font-size:11px}.wrap{padding:10px}.hero-main{min-height:290px}.crown{font-size:55px}.tagline{font-size:15px}.checks{gap:8px;font-size:11px}.quick{grid-template-columns:repeat(2,1fr);gap:8px}.quick a{min-height:82px}.content{grid-template-columns:1fr}.editor{flex-direction:column;text-align:center}.editor h2{font-size:25px}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:12px}.footer{line-height:2}}
+:root{
+  --bg:#08070a; --card:#121015; --card2:#18151a; --border:#2a1f25;
+  --red:#e04848; --text:#fff; --muted:#8d8893; --green:#2ecc71;
+  --grad:linear-gradient(135deg,#ff6b6b,#c92a2a);
+  --glow:rgba(224,72,72,.35);
+  --font:'Cairo',Tahoma,sans-serif;
+  --r-tl:15px; --r-tr:15px; --r-bl:15px; --r-br:15px;
+}
+*{box-sizing:border-box;margin:0;padding:0;font-family:var(--font);-webkit-tap-highlight-color:transparent;}
+body{background:var(--bg);color:var(--text);min-height:100vh;
+  background-image:radial-gradient(circle at 50% 0%,var(--glow),transparent 55%);
+  padding-bottom:40px;}
+.wrap{max-width:520px;margin:0 auto;padding:15px;}
 
-/* ===== ALMOGHANI CONTROL STUDIO ===== */
-.admin-overlay{position:fixed;inset:0;background:#000c;backdrop-filter:blur(10px);z-index:100;display:none;align-items:center;justify-content:center;padding:14px}
-.admin-overlay.open{display:flex}
-.admin-shell{width:min(1180px,100%);height:min(92vh,900px);overflow:hidden;border:1px solid #b52332;border-radius:18px;background:linear-gradient(145deg,#17181e,#08090d);box-shadow:0 0 45px #f20b2044;display:flex;flex-direction:column}
-.admin-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 18px;border-bottom:1px solid #70202a;background:#0a0b10}
-.admin-head h2{margin:0;font-size:20px}.admin-head p{margin:2px 0 0;color:#aaa;font-size:12px}
-.admin-actions{display:flex;gap:7px;flex-wrap:wrap}
-.admin-tabs{display:flex;gap:7px;padding:10px 14px;overflow:auto;border-bottom:1px solid #34343b;background:#101116}
-.admin-tabs button{white-space:nowrap;border:1px solid #4c252b;background:#17181e;border-radius:9px;padding:8px 13px}
-.admin-tabs button.active{background:linear-gradient(#a70a1a,#3b0710);border-color:#ff3446;box-shadow:var(--glow)}
-.admin-body{padding:16px;overflow:auto;flex:1}
-.admin-section h3{margin:0 0 12px;border-bottom:1px solid #482027;padding-bottom:8px}
-.admin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.admin-field{display:flex;flex-direction:column;gap:5px;border:1px solid #33343b;background:#101116;border-radius:10px;padding:10px}
-.admin-field label{font-size:12px;color:#ddd;font-weight:800}
-.admin-field input,.admin-field textarea,.admin-field select{width:100%;border:1px solid #494a52;border-radius:7px;background:#08090d;color:#fff;padding:9px;font:inherit;font-size:13px;outline:none}
-.admin-field input:focus,.admin-field textarea:focus{border-color:#f21b2b;box-shadow:0 0 0 2px #f21b2b22}
-.admin-field input[type=color]{height:42px;padding:4px}
-.admin-field textarea{min-height:72px;resize:vertical}
-.admin-hint{color:#999;font-size:11px}.admin-savebar{padding:10px 16px;border-top:1px solid #3a2025;background:#0a0b10;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.admin-status{font-size:12px;color:#4be39a}.admin-danger{border-color:#9b2530!important;color:#ff8791!important}
-@media(max-width:650px){.admin-overlay{padding:0}.admin-shell{height:100vh;border-radius:0}.admin-grid{grid-template-columns:1fr}.admin-head{align-items:flex-start}.admin-head h2{font-size:16px}.admin-actions .small-btn{padding:6px 8px;font-size:11px}}
+header{display:flex;align-items:center;gap:12px;padding:8px 0 16px;border-bottom:1px solid #1c181e;}
+.logo{width:48px;height:48px;border-radius:14px;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:22px;color:#1a0505;box-shadow:0 0 20px var(--glow);
+  overflow:hidden;background-size:cover;background-position:center;flex-shrink:0;}
+.logo img{width:100%;height:100%;object-fit:cover;}
+.brand h1{font-size:16px;font-weight:900;}
+.brand p{font-size:12px;color:var(--muted);}
 
-</style></head>
+.nav{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:15px 0 25px;}
+.nav button{background:var(--card);border:1px solid var(--border);color:var(--text);
+  padding:11px;border-radius:13px;font-size:12px;font-weight:700;cursor:pointer;transition:.2s;}
+.nav button:hover{border-color:var(--red);}
+.nav button.live{background:rgba(46,204,113,.1);border-color:rgba(46,204,113,.35);}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+  background:var(--green);box-shadow:0 0 8px var(--green);
+  animation:pulse 1.5s infinite;margin-left:4px;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+.hero{text-align:center;margin-bottom:22px;}
+.hero span{color:var(--red);font-size:12px;font-weight:800;letter-spacing:3px;}
+.hero h2{font-size:23px;font-weight:900;margin:6px 0;}
+.hero p{font-size:13px;color:var(--muted);}
+
+.card{background:var(--card);border:1px solid #341f26;border-radius:22px;
+  padding:15px;box-shadow:0 12px 45px rgba(224,72,72,.12);margin-bottom:28px;}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.mini{width:36px;height:36px;border-radius:10px;background:#1a171c;
+  border:1px solid #2e2529;color:var(--text);cursor:pointer;font-size:13px;}
+.mini.stop{color:var(--red);}
+.pill{background:#1a171c;border:1px solid #2e2529;padding:5px 12px;
+  border-radius:20px;font-size:12px;display:inline-block;margin-left:6px;}
+.pill.live{background:rgba(46,204,113,.1);border-color:rgba(46,204,113,.35);}
+
+.screen{position:relative;background:#000;height:220px;
+  border:1px solid #1f1b20;overflow:hidden;margin-bottom:14px;
+  border-radius:var(--r-tl) var(--r-tr) var(--r-br) var(--r-bl);}
+.screen video,.screen iframe{position:absolute;inset:0;width:100%;height:100%;
+  border:none;object-fit:contain;background:#000;display:none;}
+.screen.on video,.screen.on iframe{display:block;}
+.placeholder{width:100%;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;cursor:pointer;
+  background:radial-gradient(circle,#120b0d,#050405);}
+.screen.on .placeholder{display:none;}
+.bigplay{width:66px;height:66px;border-radius:50%;background:var(--grad);
+  display:flex;align-items:center;justify-content:center;font-size:24px;
+  color:#1a0505;box-shadow:0 0 28px var(--glow);margin-bottom:10px;cursor:pointer;}
+.placeholder p{font-size:15px;font-weight:800;}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px;}
+.btn{padding:13px;border-radius:13px;font-size:13px;font-weight:800;
+  cursor:pointer;border:1px solid #2b2328;background:#18151a;color:var(--text);
+  display:flex;align-items:center;justify-content:center;gap:6px;transition:.2s;}
+.btn:hover{border-color:var(--red);}
+.btn.red{background:var(--grad);border:none;color:#1a0505;box-shadow:0 5px 18px var(--glow);}
+.btn.full{grid-column:1/-1;}
+
+.icons{display:flex;justify-content:space-around;background:#171419;
+  border:1px solid #262025;border-radius:13px;padding:12px;margin-top:12px;}
+.icons span{color:var(--muted);font-size:16px;cursor:pointer;padding:4px;transition:.2s;}
+.icons span:hover{color:var(--red);}
+
+.sec-title{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:900;margin-bottom:6px;}
+.sec-title::before{content:'';width:8px;height:8px;background:var(--red);
+  border-radius:50%;box-shadow:0 0 10px var(--red);}
+.sec-desc{font-size:12px;color:var(--muted);line-height:1.7;margin-bottom:14px;}
+
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:25px;}
+.lnk{background:var(--card);border:1px solid #381f25;border-radius:15px;
+  padding:14px;display:flex;align-items:center;gap:10px;cursor:pointer;transition:.2s;position:relative;}
+.lnk:hover{border-color:var(--red);transform:translateY(-2px);}
+.lnk-ico{width:42px;height:42px;border-radius:11px;background:rgba(224,72,72,.12);
+  color:var(--red);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.lnk h4{font-size:14px;font-weight:800;}
+.lnk span{font-size:11px;color:var(--red);font-weight:700;}
+.lnk .del{position:absolute;top:6px;left:6px;background:#c92a2a;border:none;
+  color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;cursor:pointer;line-height:1;}
+
+.share{background:var(--card);border:1px solid #2b2328;border-radius:20px;padding:18px;}
+.share h3{font-size:15px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.row{display:flex;gap:8px;margin-bottom:10px;}
+.url{flex:1;background:#100e12;border:1px solid #262126;border-radius:12px;
+  padding:11px 14px;font-size:13px;color:var(--muted);direction:ltr;
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.sq{width:46px;height:46px;border-radius:12px;background:#1c181e;
+  border:1px solid #2d252b;color:var(--text);cursor:pointer;font-size:16px;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.sq.red{background:var(--grad);border:none;color:#1a0505;box-shadow:0 0 16px var(--glow);}
+.foot{font-size:11px;color:var(--muted);text-align:center;}
+
+.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%) translateY(100px);
+  background:#1b171e;border:1px solid var(--red);color:#fff;padding:12px 22px;
+  border-radius:14px;font-size:13px;font-weight:700;z-index:999;opacity:0;transition:.35s;}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;z-index:1000;padding:15px;}
+.modal.on{display:flex;}
+.box{background:var(--card);border:1px solid var(--border);border-radius:20px;
+  padding:18px;width:100%;max-width:500px;max-height:90vh;overflow-y:auto;}
+.box h3{font-size:16px;margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.box label{font-size:12px;color:var(--muted);display:block;margin:10px 0 5px;}
+.box input,.box select{width:100%;padding:10px 12px;border-radius:9px;
+  background:#0e0c10;border:1px solid #2a242b;color:#fff;font-size:13px;font-family:var(--font);}
+.box input:focus,.box select:focus{outline:none;border-color:var(--red);}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap;}
+.tab{flex:1;padding:9px;border-radius:10px;background:#1a171c;border:1px solid #2e2529;
+  color:#fff;font-size:12px;cursor:pointer;font-weight:700;min-width:80px;}
+.tab.on{background:var(--grad);border:none;color:#1a0505;}
+.tab-content{display:none;}
+.tab-content.on{display:block;}
+.tpl-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0;}
+.tpl{padding:14px;border-radius:12px;cursor:pointer;text-align:center;
+  font-size:12px;font-weight:700;border:2px solid transparent;color:#fff;}
+.tpl.on{border-color:#fff;}
+
+@media(max-width:380px){
+  .nav{grid-template-columns:1fr 1fr;}
+  .grid2,.links,.tpl-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
 <body>
-<header class="top"><a class="brand-mini" href="#home">ALMOGHANI<span><b>.NET</b></span></a><label class="search"><span>⌕</span><input id="search" placeholder="ابحث في الموقع ..." aria-label="ابحث في الموقع"></label><div class="top-actions"><button class="small-btn" id="lang">🌐 عربي</button><button class="small-btn" id="openAdmin" type="button">⚙ لوحة التحكم</button></div></header>
-<nav class="nav" aria-label="التنقل الرئيسي"><a class="active" href="#home"><span>⌂</span>الرئيسية</a><a href="#video"><span>▣</span>مكالمة فيديو</a><a href="#ai"><span>▧</span>الذكاء الاصطناعي</a><a href="#editor"><span>‹/›</span>محرر الأكواد</a><a href="#bein"><span>◉</span>قنوات beIN</a><a href="#league"><span>⚽</span>تابع الدوري</a><a href="#share"><span>▱</span>مشاركتي الشاشة</a><a href="#mail"><span>✉</span>البريد العشوائي</a><a href="#more"><span>☷</span>المزيد</a></nav>
-<main class="wrap" id="home"><section class="hero"><div class="hero-main"><div class="hero-copy">
-<div class="crown">♛</div><h1>ALMOGHANI<em>.NET</em></h1>
-<div class="tagline">شاشة البث المباشر</div>
-<div class="broadcast-screen">
-<div class="broadcast-top"><span>ALMOGHANI LIVE</span><span class="broadcast-live">LIVE</span></div>
-<div class="broadcast-video-wrap">
-<video id="heroBroadcastVideo" class="broadcast-video" controls playsinline preload="none"></video>
-<img id="heroBroadcastLogo" class="broadcast-logo pos-tr" alt="شعار البث" />
-<div class="broadcast-placeholder" id="heroBroadcastPlaceholder"><span class="play-mark">▶</span><strong>شاشة البث المباشر</strong><small>أدخل رابط البث لتشغيله هنا</small></div>
-</div>
-<div class="broadcast-controls"><input id="heroBroadcastUrl" type="url" inputmode="url" placeholder="ضع رابط البث هنا (m3u8 / mp4)" aria-label="رابط البث"><button type="button" onclick="startHeroBroadcast()">تشغيل البث ▶</button></div>
-<div class="broadcast-status" id="heroBroadcastStatus">جاهز لاستقبال رابط البث</div>
-</div>
-<div class="checks"><span><b>✓</b> بث مباشر</span><span><b>✓</b> أدوات متقدمة</span><span><b>✓</b> محتوى متنوع</span></div>
-<button class="primary" onclick="document.querySelector('#tools').scrollIntoView({behavior:'smooth'})">اكتشف خدمات الموقع　▶</button>
-</div></div><aside class="matches"><h3>⚽ مباريات اليوم <span class="live">LIVE</span></h3><div class="match"><div>👑 ريال مدريد<small>إسبانيا</small></div><strong>VS</strong><div>🔵 برشلونة<small>إسبانيا</small></div></div><div class="match"><div>🔴 باريس<small>فرنسا</small></div><strong>VS</strong><div>⚪ موناكو<small>فرنسا</small></div></div><div class="match"><div>🔵 الهلال<small>السعودية</small></div><strong>VS</strong><div>🟡 الاتحاد<small>السعودية</small></div></div><a class="primary" style="display:block;text-align:center;margin-top:8px" href="#league">جميع المباريات　▶</a></aside></section>
-<section class="quick" id="tools"><a href="#league"><i>⚽</i>تابع الدوري</a><a href="#video"><i>📹</i>مكالمة فيديو</a><a href="#ai"><i>✧</i>الذكاء الاصطناعي</a><a href="#bein"><i>📺</i>قنوات beIN</a><a href="#editor"><i>‹/›</i>محرر الأكواد</a><a href="#share"><i>🖥</i>مشاركتي الشاشة</a><a href="#live"><i>🔴</i>البث المباشر</a><a href="#mail"><i>✉</i>البريد العشوائي</a></section>
-<section class="content"><aside class="panel"><h3>⚡ أدوات سريعة</h3><div class="tool-row">بريد مؤقت <span>✉</span></div><div class="tool-row">اختصار الروابط <span>↗</span></div><div class="tool-row">مشاركة شاشة <span>▣</span></div><div class="tool-row">مساعد ذكي <span>✧</span></div><div class="tool-row">مولّد QR <span>▦</span></div></aside>
-<article class="panel" id="editor"><div class="editor"><div><div class="code-icon">‹/›</div></div><div><h2>محرر الأكواد</h2><p>اكتب، عدّل، ونفّذ كودك بكل سهولة.</p><a class="primary" href="#editor">ابدأ الآن　▶</a></div><div style="font-size:35px">🟥 🟦 🟨</div></div></article>
-<aside class="panel standings" id="league"><h3>🏆 جدول الترتيب</h3><div><b>#</b><b>الفريق</b><b>النقاط</b></div><div><b>1</b><span>الهلال</span><strong>42</strong></div><div><b>2</b><span>الاتحاد</span><strong>40</strong></div><div><b>3</b><span>النصر</span><strong>38</strong></div><div><b>4</b><span>الأهلي</span><strong>36</strong></div></aside></section>
-<h2 class="section-title">✦ استكشف عالم ALMOGHANI</h2><section class="feature-grid"><a class="feature" id="ai" href="#ai"><strong>✧ الذكاء الاصطناعي</strong><p>مساعدك الذكي وأدوات الإبداع والإنتاج.</p></a><a class="feature" id="video" href="#video"><strong>▣ مكالمة فيديو</strong><p>تواصل بالصوت والصورة من مكان واحد.</p></a><a class="feature" id="share" href="#share"><strong>▱ مشاركتي الشاشة</strong><p>شارك شاشتك وتعاون عن بُعد.</p></a><a class="feature" id="bein" href="#bein"><strong>◉ قنوات beIN</strong><p>منطقة مخصصة لقنواتك ومحتواك الرياضي.</p></a><a class="feature" id="live" href="#live"><strong>🔴 البث المباشر</strong><p>واجهة موحدة للوصول إلى البث المباشر.</p></a><a class="feature" id="mail" href="#mail"><strong>✉ البريد العشوائي</strong><p>إدارة البريد المؤقت والرسائل الواردة.</p></a><a class="feature" id="more" href="#more"><strong>⚡ أدوات إضافية</strong><p>أدوات رقمية مختارة لإنجاز أسرع.</p></a><a class="feature" id="control" href="#admin" onclick="openAdminPanel(event)"><strong>⚙ لوحة التحكم</strong><p>إدارة إعدادات الموقع ومحتواه.</p></a></section>
-</main>
-<div class="admin-overlay" id="adminOverlay" aria-hidden="true">
- <section class="admin-shell" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
-  <header class="admin-head">
-   <div><h2 id="adminTitle">♛ استوديو التحكم — ALMOGHANI.NET</h2><p>تحكم شامل بالهوية، التصميم، المحتوى والأقسام — إدارة سحابية</p></div>
-   <div class="admin-actions"><button class="small-btn" id="exportSettings">تصدير الإعدادات</button><button class="small-btn" id="importSettings">استيراد</button><input id="importFile" type="file" accept="application/json" hidden><button class="small-btn" id="closeAdmin">✕ إغلاق</button></div>
+<div class="wrap">
+
+  <header>
+    <div class="logo" id="logoBox">A</div>
+    <div class="brand">
+      <h1 id="t-brand">ALMOGHANI LIVE</h1>
+      <p id="t-sub">غرفة البث الشخصي</p>
+    </div>
   </header>
-  <nav class="admin-tabs" id="adminTabs"></nav>
-  <div class="admin-body" id="adminBody"></div>
-  <footer class="admin-savebar"><span class="admin-status" id="adminStatus">● التعديلات تحفظ تلقائياً على هذا الجهاز</span><div class="admin-actions"><button class="small-btn admin-danger" id="resetSettings">استعادة الافتراضي</button><button class="primary" id="saveSettings">حفظ التعديلات</button></div></footer>
- </section>
+
+  <div class="nav">
+    <button class="live"><span class="dot"></span> مباشر الآن</button>
+    <button onclick="openAdmin()">⚙ لوحة التحكم</button>
+    <button onclick="lockScreenShare()">🔒 مشاركة الشاشة</button>
+  </div>
+
+  <div class="hero">
+    <span id="t-tag">ALMOGHANI LIVE</span>
+    <h2 id="t-name">AHMED ALMOGHANI</h2>
+    <p id="t-desc">مساحة بث خاصة، مباشرة وبسهولة.</p>
+  </div>
+
+  <div class="card">
+    <div class="bar">
+      <div>
+        <button class="mini stop" onclick="stopAll()">■</button>
+        <button class="mini" id="miniBtn" onclick="togglePlay()">▶</button>
+      </div>
+      <div>
+        <span class="pill" id="timer">362:20:24</span>
+        <span class="pill live"><span class="dot"></span> مباشر</span>
+      </div>
+    </div>
+
+    <div class="screen" id="screen">
+      <div class="placeholder" onclick="togglePlay()">
+        <div class="bigplay" id="bigBtn">▶</div>
+        <p id="txt">استئناف البث</p>
+      </div>
+      <video id="video" controls playsinline crossorigin="anonymous"></video>
+      <iframe id="iframe" allowfullscreen allow="autoplay; fullscreen; encrypted-media"></iframe>
+    </div>
+
+    <div class="grid2">
+      <button class="btn red" onclick="reload()">↻ تحديث البث</button>
+      <button class="btn" onclick="pip()">▣ شاشة صغيرة عائمة</button>
+      <button class="btn full" onclick="openExt()">↗ فتح البث في المتصفح</button>
+    </div>
+
+    <div class="icons">
+      <span onclick="copyStream()" title="نسخ">⧉</span>
+      <span onclick="mute()" id="vol" title="الصوت">🔊</span>
+      <span onclick="fullscreen()" title="ملء الشاشة">⛶</span>
+      <span onclick="reload()" title="تحديث">↻</span>
+    </div>
+  </div>
+
+  <div class="sec-title">الأقسام والروابط المباشرة</div>
+  <p class="sec-desc">اضغط «تشغيل هنا» لعرض الرابط داخل الشاشة بالأعلى.</p>
+  <div class="links" id="linksBox"></div>
+
+  <div class="share">
+    <h3>🔗 رابط المشاركة</h3>
+    <div class="row">
+      <div class="url" id="shareUrl"></div>
+      <button class="sq red" onclick="copyShare()">⧉</button>
+      <button class="sq" onclick="share()">↗</button>
+    </div>
+    <p class="foot">شارك هذا الرابط مع من تريد دعوته.</p>
+  </div>
 </div>
 
-<footer class="footer"><b>♛　ALMOGHANI<span>.NET</span></b><div>بوابتك لعالم التقنية والرياضة والترفيه　•　جميع الحقوق محفوظة © 2026</div></footer>
+<div class="toast" id="toast">تم</div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<div class="modal" id="modal">
+  <div class="box">
+    <h3>⚙ لوحة التحكم</h3>
+
+    <div class="tabs">
+      <button class="tab on" onclick="tab('general',this)">عام</button>
+      <button class="tab" onclick="tab('design',this)">التصميم</button>
+      <button class="tab" onclick="tab('corners',this)">الزوايا</button>
+      <button class="tab" onclick="tab('sections',this)">الأقسام</button>
+    </div>
+
+    <div class="tab-content on" id="tab-general">
+      <label>عنوان الهيدر</label>
+      <input id="in-brand" type="text">
+      <label>الوصف تحت الهيدر</label>
+      <input id="in-sub" type="text">
+      <label>الشريط العلوي (Tag)</label>
+      <input id="in-tag" type="text">
+      <label>الاسم الرئيسي</label>
+      <input id="in-name" type="text">
+      <label>الوصف الرئيسي</label>
+      <input id="in-desc" type="text">
+      <label>رابط البث الافتراضي (m3u8 / mp4 / يوتيوب)</label>
+      <input id="in-stream" type="text" placeholder="https://...m3u8">
+      <label>شعار (رابط صورة أو ارفع)</label>
+      <input id="in-logo" type="text" placeholder="https://image.png">
+      <input id="in-logoFile" type="file" accept="image/*" style="margin-top:6px">
+    </div>
+
+    <div class="tab-content" id="tab-design">
+      <label>اللون الأساسي</label>
+      <input id="in-primary" type="color" value="#e04848">
+      <label>لون الخلفية</label>
+      <input id="in-bg" type="color" value="#08070a">
+      <label>الخط</label>
+      <select id="in-font">
+        <option value="'Cairo',Tahoma,sans-serif">Cairo</option>
+        <option value="'Tajawal',Tahoma,sans-serif">Tajawal</option>
+        <option value="'Amiri',serif">Amiri</option>
+        <option value="'Lalezar',cursive">Lalezar</option>
+        <option value="Tahoma,sans-serif">Tahoma</option>
+      </select>
+      <label>قوالب جاهزة</label>
+      <div class="tpl-grid">
+        <div class="tpl" style="background:linear-gradient(135deg,#ff6b6b,#c92a2a)" onclick="applyTpl('red',this)">🔥 أحمر</div>
+        <div class="tpl" style="background:linear-gradient(135deg,#4a90e2,#1c4e80)" onclick="applyTpl('blue',this)">💙 أزرق</div>
+        <div class="tpl" style="background:linear-gradient(135deg,#2ecc71,#145a32)" onclick="applyTpl('green',this)">💚 أخضر</div>
+        <div class="tpl" style="background:linear-gradient(135deg,#9b59b6,#4a235a)" onclick="applyTpl('purple',this)">💜 بنفسجي</div>
+        <div class="tpl" style="background:linear-gradient(135deg,#f39c12,#7e5109)" onclick="applyTpl('orange',this)">🧡 برتقالي</div>
+        <div class="tpl" style="background:linear-gradient(135deg,#34495e,#0b131a)" onclick="applyTpl('dark',this)">🖤 داكن</div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-corners">
+      <label>زاوية أعلى يسار (<span id="v-tl">15</span>px)</label>
+      <input id="in-tl" type="range" min="0" max="50" value="15" oninput="document.getElementById('v-tl').innerText=this.value; liveCorner()">
+      <label>زاوية أعلى يمين (<span id="v-tr">15</span>px)</label>
+      <input id="in-tr" type="range" min="0" max="50" value="15" oninput="document.getElementById('v-tr').innerText=this.value; liveCorner()">
+      <label>زاوية أسفل يسار (<span id="v-bl">15</span>px)</label>
+      <input id="in-bl" type="range" min="0" max="50" value="15" oninput="document.getElementById('v-bl').innerText=this.value; liveCorner()">
+      <label>زاوية أسفل يمين (<span id="v-br">15</span>px)</label>
+      <input id="in-br" type="range" min="0" max="50" value="15" oninput="document.getElementById('v-br').innerText=this.value; liveCorner()">
+    </div>
+
+    <div class="tab-content" id="tab-sections">
+      <label>اسم القسم</label>
+      <input id="in-secName" type="text" placeholder="مثال: تويتر">
+      <label>الرابط</label>
+      <input id="in-secUrl" type="text" placeholder="https://...">
+      <label>أيقونة (اختياري - رمز أو رابط صورة)</label>
+      <input id="in-secIcon" type="text" placeholder="📡 أو اتركه فارغاً">
+      <button class="btn red full" style="margin-top:10px" onclick="addSection()">+ إضافة قسم</button>
+      <div id="secList" style="margin-top:12px"></div>
+    </div>
+
+    <div class="row" style="margin-top:16px">
+      <button class="btn red" style="flex:1" onclick="saveAll()">حفظ الكل</button>
+      <button class="btn" style="flex:1" onclick="document.getElementById('modal').classList.remove('on')">إغلاق</button>
+    </div>
+  </div>
+</div>
+
 <script>
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
-const cloudReady = SUPABASE_URL.startsWith("https://") && !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
-const cloud = cloudReady ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
-let adminSession = null;
-const DEFAULTS = {
-  brand:"ALMOGHANI", domain:".NET", tagline:"كل ما تحتاجه في مكان واحد",
-  crown:"♛", heroButton:"اكتشف خدمات الموقع　▶",
-  checks:"بث مباشر|أدوات متقدمة|محتوى متنوع|تجربة مميزة",
-  colors:{bg:"#07080c",panel:"#111217",panel2:"#191a20",red:"#f20b20",red2:"#85000c",silver:"#e8edf3",muted:"#a8aab2",line:"#7f1821"},
-  design:{radius:14,glow:18,font:"Cairo",heroMin:350},
-  broadcast:{width:100,maxWidth:1180,ratio:"16 / 9",radiusTL:18,radiusTR:18,radiusBR:18,radiusBL:18,logoUrl:"",logoWidth:120,logoPosition:"tr",logoOpacity:100},
-  nav:[
-   ["الرئيسية","⌂"],["مكالمة فيديو","▣"],["الذكاء الاصطناعي","▧"],["محرر الأكواد","‹/›"],["قنوات beIN","◉"],["تابع الدوري","⚽"],["مشاركتي الشاشة","▱"],["البريد العشوائي","✉"],["المزيد","☷"]
-  ],
-  quick:[
-   ["تابع الدوري","⚽","#league"],["مكالمة فيديو","📹","#video"],["الذكاء الاصطناعي","✧","#ai"],["قنوات beIN","📺","#bein"],
-   ["محرر الأكواد","‹/›","#editor"],["مشاركتي الشاشة","🖥","#share"],["البث المباشر","🔴","#live"],["البريد العشوائي","✉","#mail"]
-  ],
-  matches:[
-   ["ريال مدريد","برشلونة","10:00 م"],["باريس","موناكو","11:00 م"],["الهلال","الاتحاد","8:00 م"]
-  ],
-  standings:[["الهلال","42"],["الاتحاد","40"],["النصر","38"],["الأهلي","36"]],
-  features:[
-   ["الذكاء الاصطناعي","مساعدك الذكي وأدوات الإبداع والإنتاج."],
-   ["مكالمة فيديو","تواصل بالصوت والصورة من مكان واحد."],
-   ["مشاركتي الشاشة","شارك شاشتك وتعاون عن بُعد."],
-   ["قنوات beIN","منطقة مخصصة لقنواتك ومحتواك الرياضي."],
-   ["البث المباشر","واجهة موحدة للوصول إلى البث المباشر."],
-   ["البريد العشوائي","إدارة البريد المؤقت والرسائل الواردة."],
-   ["أدوات إضافية","أدوات رقمية مختارة لإنجاز أسرع."]
-  ],
-  footer:"بوابتك لعالم التقنية والرياضة والترفيه　•　جميع الحقوق محفوظة © 2026"
+var DEFAULT_CFG={
+  brand:'ALMOGHANI LIVE', sub:'غرفة البث الشخصي',
+  tag:'ALMOGHANI LIVE', name:'AHMED ALMOGHANI',
+  desc:'مساحة بث خاصة، مباشرة وبسهولة.',
+  stream:'https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8',
+  logo:'', logoType:'text',
+  primary:'#e04848', bg:'#08070a', font:"'Cairo',Tahoma,sans-serif",
+  tl:15, tr:15, bl:15, br:15,
+  share: location.href,
+  sections:[
+    {name:'البث المباشر', url:'https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8', icon:'📡'},
+    {name:'الموقع', url:'https://6b0feab7f370d.site123.me/#top', icon:'🌐'}
+  ]
 };
-const clone = x => JSON.parse(JSON.stringify(x));
-let settings = clone(DEFAULTS);
-try { const saved=localStorage.getItem("almoghani_control_settings"); if(saved) settings=mergeSettings(settings,JSON.parse(saved)); } catch(e){}
-function mergeSettings(base, extra){ if(!extra||typeof extra!=="object") return base; for(const k of Object.keys(extra)){ if(extra[k]&&typeof extra[k]==="object"&&!Array.isArray(extra[k])&&base[k]) base[k]=mergeSettings(base[k],extra[k]); else base[k]=extra[k]; } return base; }
-const tabs = [
- ["identity","♛ الهوية"],["design","🎨 التصميم"],["broadcast","📺 شاشة البث"],["header","▤ الرأس والقائمة"],["home","⌂ الرئيسية"],["matches","⚽ المباريات"],["sections","▣ الأقسام"],["footer","✦ التذييل"]
-];
-let activeTab="identity";
-const $=s=>document.querySelector(s);
-async 
-function startHeroBroadcast(){
- const input=document.getElementById('heroBroadcastUrl');
- const video=document.getElementById('heroBroadcastVideo');
- const placeholder=document.getElementById('heroBroadcastPlaceholder');
- const status=document.getElementById('heroBroadcastStatus');
- const url=(input.value||'').trim();
- if(!url){status.textContent='أدخل رابط البث أولاً';input.focus();return;}
- try{const parsed=new URL(url);if(!['http:','https:'].includes(parsed.protocol))throw new Error('protocol');}
- catch(e){status.textContent='الرابط غير صالح؛ استخدم http أو https';return;}
- video.pause();video.src=url;video.load();placeholder.style.display='none';
- status.textContent='جارٍ تحميل البث…';
- video.onplaying=()=>{status.textContent='البث يعمل الآن';};
- video.onerror=()=>{status.textContent='تعذر تشغيل الرابط أو أن صيغته غير مدعومة في المتصفح';placeholder.style.display='flex';};
- const playPromise=video.play();
- if(playPromise&&playPromise.catch)playPromise.catch(()=>{status.textContent='اضغط تشغيل داخل مشغل الفيديو أو تحقق من الرابط';});
+var CFG=JSON.parse(localStorage.getItem('cfg')||'null')||JSON.parse(JSON.stringify(DEFAULT_CFG));
+
+var video=document.getElementById('video'), iframe=document.getElementById('iframe');
+var screen=document.getElementById('screen'), playing=false, timerSec=362*3600+20*60+24, timerID=null, muted=false;
+
+/* تطبيق كل شيء */
+function applyCFG(){
+  document.getElementById('t-brand').innerText=CFG.brand;
+  document.getElementById('t-sub').innerText=CFG.sub;
+  document.getElementById('t-tag').innerText=CFG.tag;
+  document.getElementById('t-name').innerText=CFG.name;
+  document.getElementById('t-desc').innerText=CFG.desc;
+  document.getElementById('shareUrl').innerText=CFG.share;
+  document.documentElement.style.setProperty('--red',CFG.primary);
+  document.documentElement.style.setProperty('--bg',CFG.bg);
+  document.documentElement.style.setProperty('--font',CFG.font);
+  document.documentElement.style.setProperty('--r-tl',CFG.tl+'px');
+  document.documentElement.style.setProperty('--r-tr',CFG.tr+'px');
+  document.documentElement.style.setProperty('--r-bl',CFG.bl+'px');
+  document.documentElement.style.setProperty('--r-br',CFG.br+'px');
+
+  var logoBox=document.getElementById('logoBox');
+  if(CFG.logoType==='img'&&CFG.logo){logoBox.innerHTML='<img src="'+CFG.logo+'">';}
+  else{logoBox.innerText='A';}
+
+  /* إعادة رسم الأقسام فوراً */
+  renderSections();
+  renderSecList();
+
+  /* تعبئة الحقول */
+  document.getElementById('in-brand').value=CFG.brand;
+  document.getElementById('in-sub').value=CFG.sub;
+  document.getElementById('in-tag').value=CFG.tag;
+  document.getElementById('in-name').value=CFG.name;
+  document.getElementById('in-desc').value=CFG.desc;
+  document.getElementById('in-stream').value=CFG.stream;
+  document.getElementById('in-logo').value=CFG.logo;
+  document.getElementById('in-primary').value=CFG.primary;
+  document.getElementById('in-bg').value=CFG.bg;
+  document.getElementById('in-font').value=CFG.font;
+  document.getElementById('in-tl').value=CFG.tl;
+  document.getElementById('in-tr').value=CFG.tr;
+  document.getElementById('in-bl').value=CFG.bl;
+  document.getElementById('in-br').value=CFG.br;
+  document.getElementById('v-tl').innerText=CFG.tl;
+  document.getElementById('v-tr').innerText=CFG.tr;
+  document.getElementById('v-bl').innerText=CFG.bl;
+  document.getElementById('v-br').innerText=CFG.br;
 }
-async function openAdminPanel(e){
- if(e)e.preventDefault();
- if(!cloud){ alert("يلزم ربط Supabase أولاً. افتح ملف README واتبع خطوات الإعداد ثم ضع رابط المشروع ومفتاح Anon داخل index.html."); return; }
- const {data:{session}} = await cloud.auth.getSession(); adminSession=session;
- if(!session){ const email=prompt("البريد الإلكتروني للمدير:"); if(email===null)return; const password=prompt("كلمة مرور المدير:"); if(password===null)return;
-   const {data,error}=await cloud.auth.signInWithPassword({email:email.trim(),password});
-   if(error){alert("تعذر تسجيل الدخول: "+error.message);return;} adminSession=data.session;
- }
- const {data:allowed,error:allowErr}=await cloud.rpc("is_site_admin");
- if(allowErr||allowed!==true){await cloud.auth.signOut();adminSession=null;alert("هذا الحساب غير مصرح له بإدارة الموقع.");return;}
- $("#adminOverlay").classList.add("open");$("#adminOverlay").setAttribute("aria-hidden","false");renderAdmin();
+
+/* رسم كروت الأقسام في الصفحة */
+function renderSections(){
+  var box=document.getElementById('linksBox'); box.innerHTML='';
+  CFG.sections.forEach(function(s,i){
+    var d=document.createElement('div');
+    d.className='lnk';
+    var iconHtml = (s.icon && s.icon.indexOf('http')===0)
+      ? '<img src="'+s.icon+'" style="width:100%;height:100%;object-fit:cover;border-radius:10px">'
+      : (s.icon||'📡');
+    d.innerHTML=
+      '<button class="del" onclick="event.stopPropagation();removeSection('+i+')">✕</button>'+
+      '<div class="lnk-ico">'+iconHtml+'</div>'+
+      '<div><h4>'+s.name+'</h4><span>تشغيل هنا</span></div>';
+    d.onclick=function(){ playURL(s.url); };
+    box.appendChild(d);
+  });
 }
-window.openAdminPanel=openAdminPanel;
-function closeAdmin(){ $("#adminOverlay").classList.remove("open");$("#adminOverlay").setAttribute("aria-hidden","true"); }
-$("#openAdmin")?.addEventListener("click",openAdminPanel);
-$("#closeAdmin").addEventListener("click",closeAdmin);
-$("#adminOverlay").addEventListener("click",e=>{if(e.target.id==="adminOverlay")closeAdmin();});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAdmin();});
-function field(label,key,value,type="text",hint=""){return `<div class="admin-field"><label>${label}</label>${type==="textarea"?`<textarea data-key="${key}">${esc(value??"")}</textarea>`:`<input data-key="${key}" type="${type}" value="${esc(value??"")}">`}${hint?`<small class="admin-hint">${hint}</small>`:""}</div>`}
-function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function renderAdmin(){
- $("#adminTabs").innerHTML=tabs.map(([id,label])=>`<button class="${id===activeTab?"active":""}" data-tab="${id}">${label}</button>`).join("");
- $("#adminTabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{activeTab=b.dataset.tab;renderAdmin();});
- let out="";
- if(activeTab==="identity") out=`<section class="admin-section"><h3>هوية العلامة التجارية</h3><div class="admin-grid">${field("اسم العلامة","brand",settings.brand)}${field("امتداد الموقع","domain",settings.domain)}${field("رمز التاج","crown",settings.crown)}${field("عنوان الشعار الرئيسي","tagline",settings.tagline)}${field("نص زر الواجهة","heroButton",settings.heroButton)}</div><p class="admin-hint">تعديل الاسم والعبارات ينعكس مباشرة على واجهة الموقع.</p></section>`;
- if(activeTab==="design") out=`<section class="admin-section"><h3>الألوان والمظهر العام</h3><div class="admin-grid">${Object.entries(settings.colors).map(([k,v])=>field(({bg:"لون الخلفية",panel:"لون البطاقات",panel2:"لون البطاقات الثانوية",red:"الأحمر الأساسي",red2:"الأحمر الداكن",silver:"الفضي والنص الأساسي",muted:"النص الثانوي",line:"لون الحدود"})[k],`colors.${k}`,v,"color")).join("")}${field("استدارة الزوايا (px)","design.radius",settings.design.radius,"number")}${field("قوة التوهج (px)","design.glow",settings.design.glow,"number")}${field("ارتفاع واجهة البطل (px)","design.heroMin",settings.design.heroMin,"number")}${field("الخط","design.font",settings.design.font)}</div></section>`;
- if(activeTab==="broadcast") out=`<section class="admin-section"><h3>إعدادات شاشة البث المباشر</h3><div class="admin-grid">
- ${field("عرض الشاشة (%)","broadcast.width",settings.broadcast.width,"number","100 = عرض كامل داخل المساحة المتاحة.")}
- ${field("أقصى عرض للشاشة (px)","broadcast.maxWidth",settings.broadcast.maxWidth,"number","ارفعه إلى 1400 أو 1600 للشاشات الكبيرة.")}
- ${field("نسبة أبعاد الشاشة","broadcast.ratio",settings.broadcast.ratio,"text","مثال: 16 / 9 أو 21 / 9 أو 4 / 3.")}
- ${field("استدارة الزاوية العلوية اليمنى (px)","broadcast.radiusTR",settings.broadcast.radiusTR,"number")}
- ${field("استدارة الزاوية العلوية اليسرى (px)","broadcast.radiusTL",settings.broadcast.radiusTL,"number")}
- ${field("استدارة الزاوية السفلية اليمنى (px)","broadcast.radiusBR",settings.broadcast.radiusBR,"number")}
- ${field("استدارة الزاوية السفلية اليسرى (px)","broadcast.radiusBL",settings.broadcast.radiusBL,"number")}
- ${field("رابط صورة الشعار","broadcast.logoUrl",settings.broadcast.logoUrl,"url","ضع رابط PNG أو SVG أو WEBP، أو ارفع صورة من الخيار أدناه.")}
- ${field("عرض الشعار (px)","broadcast.logoWidth",settings.broadcast.logoWidth,"number")}
- ${field("شفافية الشعار (%)","broadcast.logoOpacity",settings.broadcast.logoOpacity,"number","من 0 إلى 100.")}
- <div class="admin-field"><label>موضع الشعار داخل شاشة العرض</label><select data-key="broadcast.logoPosition">
- <option value="tl" ${settings.broadcast.logoPosition==="tl"?"selected":""}>أعلى اليسار</option><option value="tr" ${settings.broadcast.logoPosition==="tr"?"selected":""}>أعلى اليمين</option><option value="tc" ${settings.broadcast.logoPosition==="tc"?"selected":""}>أعلى الوسط</option><option value="bl" ${settings.broadcast.logoPosition==="bl"?"selected":""}>أسفل اليسار</option><option value="br" ${settings.broadcast.logoPosition==="br"?"selected":""}>أسفل اليمين</option><option value="bc" ${settings.broadcast.logoPosition==="bc"?"selected":""}>أسفل الوسط</option>
- </select><small class="admin-hint">يمكن تغيير مكان الشعار دون تغيير حجم شاشة البث.</small></div>
- <div class="admin-field"><label>رفع صورة شعار من الجهاز</label><input id="broadcastLogoFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml"><small class="admin-hint">يُحفظ الشعار في إعدادات هذا المتصفح، ويمكن تصدير الإعدادات للاحتفاظ به.</small></div>
- </div><p class="admin-hint">تُطبّق التغييرات مباشرة على المعاينة. احفظها لتثبيتها.</p></section>`;
- if(activeTab==="header") out=`<section class="admin-section"><h3>القائمة الرئيسية</h3><div class="admin-grid">${settings.nav.map((n,i)=>field(`القسم ${i+1} — الاسم والرمز` ,`nav.${i}`,n.join("|"),"text","اكتب الاسم ثم | ثم الرمز، مثال: الرئيسية|⌂")).join("")}</div></section>`;
- if(activeTab==="home") out=`<section class="admin-section"><h3>محتوى الصفحة الرئيسية</h3><div class="admin-grid">${field("مزايا الواجهة (افصل بينها بعلامة |)","checks",settings.checks,"textarea")}${settings.quick.map((q,i)=>field(`اختصار ${i+1} — الاسم | الرمز | الرابط`,`quick.${i}`,q.join("|"),"text")).join("")}</div></section>`;
- if(activeTab==="matches") out=`<section class="admin-section"><h3>المباريات وجدول الترتيب</h3><div class="admin-grid">${settings.matches.map((m,i)=>field(`مباراة ${i+1} — الفريق الأول | الفريق الثاني | الوقت`,`matches.${i}`,m.join("|"))).join("")}${settings.standings.map((m,i)=>field(`الترتيب ${i+1} — الفريق | النقاط`,`standings.${i}`,m.join("|"))).join("")}</div><p class="admin-hint">هذه بيانات تحريرية تجريبية وليست نتائج مباشرة من مزود رياضي.</p></section>`;
- if(activeTab==="sections") out=`<section class="admin-section"><h3>وصف أقسام الموقع</h3><div class="admin-grid">${settings.features.map((f,i)=>field(`القسم ${i+1} — العنوان | الوصف`,`features.${i}`,f.join("|"),"textarea")).join("")}</div></section>`;
- if(activeTab==="footer") out=`<section class="admin-section"><h3>التذييل وحقوق الموقع</h3><div class="admin-grid">${field("نص التذييل","footer",settings.footer,"textarea")}</div></section>`;
- $("#adminBody").innerHTML=out;
- $("#adminBody").querySelectorAll("[data-key]").forEach(el=>{const update=()=>{setPath(el.dataset.key,el.value);applySettings();$("#adminStatus").textContent="● تم تطبيق التعديل — اضغط حفظ لتثبيته";};el.addEventListener("input",update);el.addEventListener("change",update);});
- const logoFile=$("#broadcastLogoFile");if(logoFile)logoFile.addEventListener("change",e=>{const file=e.target.files?.[0];if(!file)return;if(!file.type.startsWith("image/")){alert("اختر ملف صورة صالحاً");return;}const reader=new FileReader();reader.onload=()=>{settings.broadcast.logoUrl=String(reader.result);applySettings();$("#adminStatus").textContent="● تم تحميل الشعار — اضغط حفظ لتثبيته";};reader.readAsDataURL(file);});
-}
-function setPath(path,value){const p=path.split(".");let obj=settings;for(let i=0;i<p.length-1;i++)obj=obj[p[i]];let val=value;if(path.startsWith("design."))val=Number(value)||0;if(path.startsWith("broadcast.") && !["ratio","logoUrl","logoPosition"].includes(p[1]))val=Number(value)||0;if(path.startsWith("colors."))val=value;if(path.startsWith("nav.")||path.startsWith("quick.")||path.startsWith("matches.")||path.startsWith("standings.")||path.startsWith("features.")){let idx=Number(p[1]);val=value.split("|");if(path.startsWith("nav."))val=[val[0]||"",val.slice(1).join("|")||"•"];if(path.startsWith("quick."))val=[val[0]||"",val[1]||"✦",val[2]||"#home"];if(path.startsWith("matches."))val=[val[0]||"",val[1]||"",val[2]||""];if(path.startsWith("standings."))val=[val[0]||"",val[1]||"0"];if(path.startsWith("features."))val=[val[0]||"",val.slice(1).join("|")||""];}obj[p[p.length-1]]=val;}
-function applySettings(){
- settings=mergeSettings(clone(DEFAULTS),settings);
- document.documentElement.style.setProperty("--bg",settings.colors.bg);document.documentElement.style.setProperty("--panel",settings.colors.panel);document.documentElement.style.setProperty("--panel2",settings.colors.panel2);document.documentElement.style.setProperty("--red",settings.colors.red);document.documentElement.style.setProperty("--red2",settings.colors.red2);document.documentElement.style.setProperty("--silver",settings.colors.silver);document.documentElement.style.setProperty("--muted",settings.colors.muted);document.documentElement.style.setProperty("--line",settings.colors.line);document.documentElement.style.setProperty("--glow",`0 0 ${settings.design.glow}px ${settings.colors.red}55, inset 0 0 16px ${settings.colors.red}15`);
- document.body.style.background=`radial-gradient(ellipse at 50% -10%,${settings.colors.red2} 0,transparent 38%),linear-gradient(135deg,${settings.colors.bg},#111116 50%,${settings.colors.bg})`;document.body.style.fontFamily=`"${settings.design.font}",Cairo,Arial,sans-serif`;
- document.querySelector(".brand-mini").innerHTML=esc(settings.brand)+`<b>${esc(settings.domain)}</b>`;document.querySelector(".hero h1").innerHTML=esc(settings.brand)+`<em>${esc(settings.domain)}</em>`;document.querySelector(".crown").textContent=settings.crown;document.querySelector(".tagline").textContent=settings.tagline;document.querySelector(".hero-main").style.minHeight=settings.design.heroMin+"px";document.querySelector(".hero-main").style.borderRadius=settings.design.radius+"px";
- document.querySelector(".checks").innerHTML=settings.checks.split("|").map(x=>`<span><b>✓</b> ${esc(x)}</span>`).join("");document.querySelector(".hero-copy .primary").textContent=settings.heroButton;
- document.querySelectorAll(".nav a").forEach((a,i)=>{if(settings.nav[i])a.innerHTML=`<span>${esc(settings.nav[i][1])}</span>${esc(settings.nav[i][0])}`;});
- document.querySelectorAll(".quick a").forEach((a,i)=>{if(settings.quick[i])a.innerHTML=`<i>${esc(settings.quick[i][1])}</i>${esc(settings.quick[i][0])}`;});
- document.querySelectorAll(".match").forEach((a,i)=>{if(settings.matches[i]){let m=settings.matches[i];a.innerHTML=`<div>${esc(m[0])}<small>الفريق الأول</small></div><strong>VS<small>${esc(m[2])}</small></strong><div>${esc(m[1])}<small>الفريق الثاني</small></div>`;}});
- document.querySelectorAll(".standings div").forEach((a,i)=>{if(i>0&&settings.standings[i-1]){let m=settings.standings[i-1];a.innerHTML=`<b>${i}</b><span>${esc(m[0])}</span><strong>${esc(m[1])}</strong>`;}});
- document.querySelectorAll(".feature-grid .feature").forEach((a,i)=>{if(settings.features[i])a.innerHTML=`<strong>${esc(settings.features[i][0])}</strong><p>${esc(settings.features[i][1])}</p>`;});
- document.querySelector(".footer div").textContent=settings.footer;
- const bs=document.querySelector(".broadcast-screen"), bw=document.querySelector(".broadcast-video-wrap"), logo=document.getElementById("heroBroadcastLogo");
- if(bs){
-  const b=settings.broadcast||DEFAULTS.broadcast;
-  bs.style.width=Math.max(30,Math.min(100,Number(b.width)||100))+"%";
-  bs.style.maxWidth=Math.max(320,Math.min(2400,Number(b.maxWidth)||1180))+"px";
-  bs.style.borderRadius=`${Math.max(0,b.radiusTL||0)}px ${Math.max(0,b.radiusTR||0)}px ${Math.max(0,b.radiusBR||0)}px ${Math.max(0,b.radiusBL||0)}px`;
-  if(bw){const ratio=String(b.ratio||"16 / 9").replace(/[^0-9./ ]/g,"");bw.style.aspectRatio=ratio||"16 / 9";}
-  if(logo){
-   logo.src=b.logoUrl||"";logo.style.width=Math.max(24,Math.min(500,Number(b.logoWidth)||120))+"px";
-   logo.style.opacity=Math.max(0,Math.min(100,Number(b.logoOpacity??100)))/100;
-   logo.className="broadcast-logo pos-"+(b.logoPosition||"tr");
-   logo.style.display=b.logoUrl?"block":"none";
-   logo.onerror=()=>{logo.style.display="none";};
+
+/* قائمة الأقسام في لوحة التحكم */
+function renderSecList(){
+  var box=document.getElementById('secList'); box.innerHTML='';
+  if(CFG.sections.length===0){
+    box.innerHTML='<p style="font-size:12px;color:var(--muted);text-align:center;padding:10px">لا توجد أقسام بعد</p>';
+    return;
   }
- }
- document.title=settings.brand+settings.domain+" | بوابتك الرقمية";
+  CFG.sections.forEach(function(s,i){
+    var row=document.createElement('div');
+    row.style.cssText='display:flex;gap:6px;margin-bottom:6px;background:#0e0c10;padding:8px;border-radius:8px;font-size:12px;align-items:center;border:1px solid #2a242b';
+    row.innerHTML=
+      '<div style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+
+      (s.icon||'🔗')+' '+s.name+' → <span style="color:var(--muted)">'+s.url+'</span></div>'+
+      '<button onclick="removeSection('+i+')" style="background:#c92a2a;border:none;color:#fff;padding:5px 9px;border-radius:6px;cursor:pointer;flex-shrink:0">حذف</button>';
+    box.appendChild(row);
+  });
 }
-async function save(){
- try{localStorage.setItem("almoghani_control_settings",JSON.stringify(settings));}catch(e){}
- if(!cloud||!adminSession){$("#adminStatus").textContent="⚠ التعديل محلي فقط — اربط قاعدة البيانات وسجّل دخول المدير";return;}
- $("#saveSettings").disabled=true;$("#adminStatus").textContent="جارٍ الحفظ في قاعدة البيانات…";
- const {error}=await cloud.from("site_settings").upsert({id:1,settings:settings,updated_at:new Date().toISOString(),updated_by:adminSession.user.id});
- $("#saveSettings").disabled=false;
- if(error){$("#adminStatus").textContent="تعذر الحفظ السحابي: "+error.message;}
- else{$("#adminStatus").textContent="✓ تم حفظ التعديلات سحابياً — ستظهر لجميع الزوار";}
+
+function save(){
+  localStorage.setItem('cfg',JSON.stringify(CFG));
 }
-$("#saveSettings").addEventListener("click",save);
-$("#resetSettings").addEventListener("click",()=>{if(confirm("استعادة جميع إعدادات التصميم والمحتوى الافتراضية؟")){settings=clone(DEFAULTS);save();renderAdmin();applySettings();}});
-$("#exportSettings").addEventListener("click",()=>{let blob=new Blob([JSON.stringify(settings,null,2)],{type:"application/json"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="almoghani-settings.json";a.click();URL.revokeObjectURL(a.href);});
-$("#importSettings").addEventListener("click",()=>$("#importFile").click());
-$("#importFile").addEventListener("change",async e=>{let f=e.target.files[0];if(!f)return;try{settings=mergeSettings(clone(DEFAULTS),JSON.parse(await f.text()));save();applySettings();renderAdmin();}catch(err){alert("ملف الإعدادات غير صالح");}});
-document.getElementById("search").addEventListener("keydown",e=>{if(e.key==="Enter"){let q=e.target.value.trim();if(q){let links=[...document.querySelectorAll(".quick a,.feature")];let hit=links.find(a=>a.textContent.toLowerCase().includes(q.toLowerCase()));if(hit)hit.scrollIntoView({behavior:"smooth",block:"center"});else alert("لم يتم العثور على قسم مطابق. جرّب كلمة أخرى.");}}});
-document.getElementById("lang").addEventListener("click",()=>alert("واجهة الموقع الحالية باللغة العربية. يمكن إضافة ترجمة إنجليزية كاملة في مرحلة التطوير التالية."));
-async function loadCloudSettings(){
- if(!cloud){applySettings();return;}
- try{const {data,error}=await cloud.from("site_settings").select("settings").eq("id",1).maybeSingle();
-  if(!error&&data?.settings){settings=mergeSettings(clone(DEFAULTS),data.settings);try{localStorage.setItem("almoghani_control_settings",JSON.stringify(settings));}catch(e){}}
- }catch(e){}
- applySettings();
+
+function tab(id,el){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('on');});
+  document.querySelectorAll('.tab-content').forEach(function(c){c.classList.remove('on');});
+  el.classList.add('on');
+  document.getElementById('tab-'+id).classList.add('on');
 }
-loadCloudSettings();
+
+function saveAll(){
+  CFG.brand=document.getElementById('in-brand').value;
+  CFG.sub=document.getElementById('in-sub').value;
+  CFG.tag=document.getElementById('in-tag').value;
+  CFG.name=document.getElementById('in-name').value;
+  CFG.desc=document.getElementById('in-desc').value;
+  CFG.stream=document.getElementById('in-stream').value;
+  CFG.logo=document.getElementById('in-logo').value;
+  CFG.primary=document.getElementById('in-primary').value;
+  CFG.bg=document.getElementById('in-bg').value;
+  CFG.font=document.getElementById('in-font').value;
+  CFG.tl=+document.getElementById('in-tl').value;
+  CFG.tr=+document.getElementById('in-tr').value;
+  CFG.bl=+document.getElementById('in-bl').value;
+  CFG.br=+document.getElementById('in-br').value;
+  CFG.share=document.getElementById('in-share')?document.getElementById('in-share').value:CFG.share;
+  save();
+  applyCFG();
+  document.getElementById('modal').classList.remove('on');
+  toast('✅ تم الحفظ بنجاح');
+}
+
+document.getElementById('in-logoFile').addEventListener('change',function(e){
+  var file=e.target.files[0]; if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(){
+    CFG.logo=reader.result; CFG.logoType='img';
+    document.getElementById('in-logo').value='(تم رفع صورة)';
+    save(); applyCFG(); toast('✅ تم رفع الشعار');
+  };
+  reader.readAsDataURL(file);
+});
+
+var THEMES={
+  red:{bg:'#08070a',primary:'#e04848'},
+  blue:{bg:'#070b14',primary:'#4a90e2'},
+  green:{bg:'#060c08',primary:'#2ecc71'},
+  purple:{bg:'#0c0714',primary:'#9b59b6'},
+  orange:{bg:'#100b05',primary:'#f39c12'},
+  dark:{bg:'#000000',primary:'#555555'}
+};
+function applyTpl(k,el){
+  var t=THEMES[k]; if(!t)return;
+  CFG.bg=t.bg; CFG.primary=t.primary;
+  document.querySelectorAll('.tpl').forEach(function(x){x.classList.remove('on');});
+  el.classList.add('on');
+  save(); applyCFG(); toast('🎨 تم تطبيق القالب');
+}
+
+/* إضافة قسم يظهر فوراً */
+function addSection(){
+  var name=document.getElementById('in-secName').value.trim();
+  var url=document.getElementById('in-secUrl').value.trim();
+  var icon=document.getElementById('in-secIcon').value.trim()||'🔗';
+  if(!name||!url){ toast('⚠ املأ الاسم والرابط'); return; }
+  CFG.sections.push({name:name, url:url, icon:icon});
+  save();
+  document.getElementById('in-secName').value='';
+  document.getElementById('in-secUrl').value='';
+  document.getElementById('in-secIcon').value='';
+  applyCFG(); /* يحدّث الصفحة والقائمة فوراً */
+  toast('✅ تمت إضافة القسم: '+name);
+}
+function removeSection(i){
+  var nm=CFG.sections[i].name;
+  CFG.sections.splice(i,1);
+  save(); applyCFG();
+  toast('🗑 تم حذف: '+nm);
+}
+
+/* زوايا فورية أثناء السحب */
+function liveCorner(){
+  document.documentElement.style.setProperty('--r-tl',document.getElementById('in-tl').value+'px');
+  document.documentElement.style.setProperty('--r-tr',document.getElementById('in-tr').value+'px');
+  document.documentElement.style.setProperty('--r-bl',document.getElementById('in-bl').value+'px');
+  document.documentElement.style.setProperty('--r-br',document.getElementById('in-br').value+'px');
+}
+
+/* تشغيل */
+function togglePlay(){
+  if(!screen.classList.contains('on')){ playURL(CFG.stream); return; }
+  if(video.style.display!=='none'&&video.src){
+    if(video.paused){video.play();playing=true;}else{video.pause();playing=false;}
+    updateBtn();
+  }
+}
+function playURL(url){
+  if(!url){ toast('لا يوجد رابط'); return; }
+  if(url.indexOf('youtube.com/watch')>-1){
+    var id=url.split('v=')[1].split('&')[0];
+    url='https://www.youtube.com/embed/'+id+'?autoplay=1';
+  } else if(url.indexOf('youtu.be/')>-1){
+    var id2=url.split('youtu.be/')[1].split('?')[0];
+    url='https://www.youtube.com/embed/'+id2+'?autoplay=1';
+  }
+  if(url.indexOf('.m3u8')>-1||url.indexOf('.mp4')>-1){
+    iframe.src=''; iframe.style.display='none';
+    video.src=url; video.style.display='block';
+    video.play().then(function(){playing=true;updateBtn();}).catch(function(){});
+  } else {
+    video.pause(); video.src=''; video.style.display='none';
+    iframe.src=url; iframe.style.display='block';
+    playing=true;
+  }
+  screen.classList.add('on');
+  startTimer(); updateBtn(); toast('▶ جاري التشغيل');
+  document.querySelector('.card').scrollIntoView({behavior:'smooth'});
+}
+function stopAll(){
+  video.pause(); video.src=''; iframe.src='';
+  screen.classList.remove('on'); playing=false;
+  clearInterval(timerID); timerID=null; updateBtn(); toast('⏹ تم الإيقاف');
+}
+function reload(){ playURL(CFG.stream); }
+function updateBtn(){
+  var sym=playing?'⏸':'▶';
+  document.getElementById('bigBtn').innerText=sym;
+  document.getElementById('miniBtn').innerText=sym;
+  document.getElementById('txt').innerText=playing?'جاري البث...':'استئناف البث';
+}
+function startTimer(){
+  if(timerID)return;
+  timerID=setInterval(function(){
+    if(!playing)return;
+    timerSec++;
+    var h=String(Math.floor(timerSec/3600)).padStart(2,'0');
+    var m=String(Math.floor((timerSec%3600)/60)).padStart(2,'0');
+    var s=String(timerSec%60).padStart(2,'0');
+    document.getElementById('timer').innerText=h+':'+m+':'+s;
+  },1000);
+}
+function mute(){
+  muted=!muted; video.muted=muted;
+  document.getElementById('vol').innerText=muted?'🔇':'🔊';
+}
+function fullscreen(){
+  if(!document.fullscreenElement){
+    if(screen.requestFullscreen)screen.requestFullscreen();
+    else if(screen.webkitRequestFullscreen)screen.webkitRequestFullscreen();
+  } else document.exitFullscreen();
+}
+function pip(){
+  if(!video.src){ toast('شغّل الفيديو أولاً'); return; }
+  if(document.pictureInPictureElement)document.exitPictureInPicture();
+  else if(video.requestPictureInPicture)video.requestPictureInPicture().catch(function(){toast('غير مدعوم');});
+  else toast('غير مدعوم');
+}
+function openExt(){ window.open(CFG.stream,'_blank'); }
+function copyShare(){ navigator.clipboard.writeText(CFG.share).then(function(){toast('📋 تم النسخ');}); }
+function copyStream(){ navigator.clipboard.writeText(CFG.stream).then(function(){toast('📋 تم النسخ');}); }
+function share(){
+  if(navigator.share)navigator.share({title:'ALMOGHANI LIVE',url:CFG.share});
+  else copyShare();
+}
+
+/* مشاركة الشاشة برقم 2121 */
+function lockScreenShare(){
+  var pin=prompt('أدخل الرقم السري لمشاركة الشاشة:');
+  if(pin!=='2121'){ toast('❌ رقم سري خاطئ'); return; }
+  if(navigator.mediaDevices&&navigator.mediaDevices.getDisplayMedia){
+    navigator.mediaDevices.getDisplayMedia({video:true,audio:true})
+      .then(function(stream){
+        video.srcObject=stream; video.style.display='block'; iframe.style.display='none';
+        video.muted=true; video.play(); screen.classList.add('on'); playing=true;
+        updateBtn(); toast('✅ تمت مشاركة الشاشة');
+        stream.getVideoTracks()[0].onended=function(){stopAll();};
+      })
+      .catch(function(){toast('تم إلغاء المشاركة');});
+  } else toast('غير مدعوم');
+}
+
+var toastT;
+function toast(msg){
+  var t=document.getElementById('toast'); t.innerText=msg;
+  t.classList.add('show');
+  clearTimeout(toastT); toastT=setTimeout(function(){t.classList.remove('show');},2000);
+}
+function openAdmin(){ document.getElementById('modal').classList.add('on'); }
+
+/* تشغيل */
+applyCFG();
 </script>
-
-</body></html>
-
-
-<!--
-============================================================
-ALMOGHANI.NET — SINGLE FILE PACKAGE
-هذا الملف يجمع واجهة الموقع ولوحة التحكم وكود إعداد قاعدة البيانات ودليل الربط.
-مهم: وجود SQL داخل هذا التعليق لا ينفذه تلقائياً.
-انسخ SQL الموجود أدناه إلى Supabase > SQL Editor ثم اضغط Run.
-
-===== SUPABASE SQL START =====
--- ALMOGHANI.NET — Supabase setup
--- Run this whole script in Supabase Dashboard > SQL Editor.
-
-create table if not exists public.site_settings (
-  id integer primary key check (id = 1),
-  settings jsonb not null,
-  updated_at timestamptz not null default now(),
-  updated_by uuid
-);
-
-create table if not exists public.admin_users (
-  email text primary key
-);
-
-alter table public.site_settings enable row level security;
-alter table public.admin_users enable row level security;
-
-drop policy if exists "Public can read site settings" on public.site_settings;
-create policy "Public can read site settings"
-  on public.site_settings for select
-  to anon, authenticated
-  using (true);
-
-drop policy if exists "Admins can insert site settings" on public.site_settings;
-create policy "Admins can insert site settings"
-  on public.site_settings for insert
-  to authenticated
-  with check (
-    (select public.is_site_admin())
-  );
-
-drop policy if exists "Admins can update site settings" on public.site_settings;
-create policy "Admins can update site settings"
-  on public.site_settings for update
-  to authenticated
-  using (
-    (select public.is_site_admin())
-  )
-  with check (
-    (select public.is_site_admin())
-  );
-
--- Admin list is intentionally not readable from the public client.
--- Admin login is validated through Supabase Auth, and write policies above
--- compare the authenticated JWT email against this table.
-revoke all on public.admin_users from anon, authenticated;
-
--- After creating the manager account in Supabase Authentication > Users,
--- add its exact email here. Replace the sample address first.
--- insert into public.admin_users(email) values ('admin@example.com');
-
--- Optional initial settings row: the site creates it on the first admin save.
-
--- Secure helper used by the website to verify manager access.
-create or replace function public.is_site_admin()
-returns boolean
-language sql
-stable
-security definer
-set search_path = public
-as $$
-  select exists (
-    select 1 from public.admin_users a
-    where lower(a.email) = lower((select auth.jwt()->>'email'))
-  );
-$$;
-revoke all on function public.is_site_admin() from public, anon;
-grant execute on function public.is_site_admin() to authenticated;
-
-===== SUPABASE SQL END =====
-
-===== ARABIC SETUP GUIDE START =====
-ALMOGHANI.NET — لوحة تحكم مركزية
-================================
-
-مهم: الملفات جاهزة للربط، لكن لا يمكن تفعيل قاعدة البيانات دون مشروع Supabase خاص بك.
-لا تضع service_role key في الموقع نهائياً. استخدم Project URL و anon/public key فقط.
-
-1) إنشاء قاعدة البيانات
-- افتح https://supabase.com وأنشئ مشروعاً جديداً.
-- افتح SQL Editor.
-- الصق محتوى الملف supabase-setup.sql ثم اضغط Run.
-
-2) إنشاء حساب المدير
-- افتح Authentication ثم Users.
-- أضف مستخدماً ببريدك وكلمة مرور قوية (أو أنشئه عبر وسيلة التسجيل المتاحة).
-- انسخ البريد الإلكتروني كما هو.
-- في SQL Editor نفّذ الأمر التالي بعد استبدال البريد:
-  insert into public.admin_users(email) values ('YOUR-EMAIL@example.com');
-
-3) ربط الموقع
-- من Supabase افتح Project Settings > API.
-- انسخ Project URL و anon/public key.
-- افتح index.html وابحث عن:
-  const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-  const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
-- استبدل القيمتين بالقيم الحقيقية.
-- ارفع index.html إلى استضافتك (واستبدل الصفحة الحالية بعد أخذ نسخة احتياطية).
-
-4) طريقة الاستخدام
-- افتح الموقع واضغط لوحة التحكم.
-- أدخل بريد المدير وكلمة المرور.
-- عدّل التصميم أو المحتوى ثم اضغط حفظ التعديلات.
-- الإعدادات العامة تقرأ من قاعدة البيانات وتظهر لكل الزوار وعلى كل الأجهزة.
-
-الحماية
-- لا تستخدم service_role key في HTML أو JavaScript.
-- لا تضف بريد أي شخص إلى admin_users إلا إذا كان مديراً موثوقاً.
-- فعّل تأكيد البريد وسياسات كلمة المرور من إعدادات Supabase حسب حاجتك.
-- لا تعتبر لوحة التحكم مكتملة النشر قبل اختبار تسجيل الدخول والحفظ من جهاز آخر.
-
-ملاحظات
-- هذه النسخة تزامن إعدادات الموقع الموجودة في لوحة التحكم الحالية.
-- لا تحول الأدوات نفسها (مكالمة الفيديو، مشاركة الشاشة، البث، البريد) إلى خدمات خلفية؛ كل خدمة تحتاج تكاملها وخادمها الخاص.
-- عند عدم إعداد Supabase، تبقى الصفحة تعمل محلياً وتعرض تنبيهاً عند محاولة فتح الإدارة.
-
-===== ARABIC SETUP GUIDE END =====
-============================================================
--->
+</body>
+</html>
